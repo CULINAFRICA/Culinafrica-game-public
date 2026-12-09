@@ -62,9 +62,8 @@ L’intégration de modules pédagogiques
 📇 Informations éditeur
 
 CulinAfrica est un projet original développé par Ama Ouattara.
-Pour tout contact professionnel : https://www.linkedin.com/in/Callmeimma
-
+Pour tout contact professionnel : linkedin.com/in/callmeama
 © Copyright
 
-Tous droits réservés – CulinAfrica © 2025
+Tous droits réservés – CulinAfrica © 2026
 Toute reproduction ou utilisation commerciale sans autorisation est strictement interdite.
